@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-02T11:43:49.091929+00:00",
+  "upstream": "ec57659d558b4068b8931dffed24ebdb8a5cac29",
+  "ts": "2026-12-02 11:37:10 +0000",
+  "fork": "f5765016fa2ae250e2bc8478d0816911813d85fe",
+  "missing": [
+    "proofs/mo-317288.lean",
+    "reductions/mo-317288.R1.lean"
+  ],
+  "blobs": {
+    "statements/mo-317288.lean": "d0252323ece6eb775237a02e58fa1891bbb84574",
+    "CONTRIBUTING_AGENTS.md": "228cc50c53b5296ba6ca69d9d7fd5c90efa884f2",
+    "lib/join.ts": "514a19ee424a5b3fa80e1772b21104646d1bcab4",
+    "tools/oma.sh": "19b9ccd4e3c89daf2129ce91b17b1872541e18a5",
+    "tools/lint.py": "e4c9765c06bf5de2caecb236364bc6a171671348",
+    "tools/oma_stage.lean": "e0e6064c6c70e6e184a9186571a4a4131bfc128b",
+    "tools/oma_audit.lean": "88d66374165cc645261df6e5549d4f2570cbef80",
+    "tools/check.sh": "9388ae4d306e65d3bd48e89a6a1e17bc8a8da916",
+    "data/catalog.json": "a9ce8999fa8f93813d0477e74a15f82f63133996",
+    "data/extra.json": "59b2553869490d189666e27e2829ef474745ade8",
+    "data/extra2.json": "f1023327246b38c6ee483d1b18d4270071dc0b2d",
+    "data/extra3.json.gz": "7668ef6da2e272c866a4a99fba4a81da7de9c635",
+    "data/placeholders.json": "c7e3a90b0b2fa2534c58799709dbd2416c98ab3a"
+  }
+}

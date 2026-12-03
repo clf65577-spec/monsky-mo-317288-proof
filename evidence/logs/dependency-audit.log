@@ -1,0 +1,30 @@
+The stored solution and target types are structurally identical
+OMA.solution: 3 direct body constants, 28277 transitive constants
+Direct traversal axioms: [Classical.choice,
+ Quot.sound,
+ propext]; Lean axiom collector: [propext, Classical.choice, Quot.sound]
+Unavailable theorem bodies: 0
+Monsky.Assembly.h1: 2 direct body constants, 27929 transitive constants
+Direct traversal axioms: [Classical.choice,
+ Quot.sound,
+ propext]; Lean axiom collector: [propext, Classical.choice, Quot.sound]
+Unavailable theorem bodies: 0
+Monsky.Assembly.h2: 2 direct body constants, 27924 transitive constants
+Direct traversal axioms: [Classical.choice,
+ Quot.sound,
+ propext]; Lean axiom collector: [propext, Classical.choice, Quot.sound]
+Unavailable theorem bodies: 0
+Monsky.Assembly.pairNext: 121 direct body constants, 19107 transitive constants
+Direct traversal axioms: [Classical.choice,
+ propext,
+ Quot.sound]; Lean axiom collector: [propext, Classical.choice, Quot.sound]
+Unavailable theorem bodies: 0
+Monsky.Assembly.correction_values: 154 direct body constants, 8100 transitive constants
+Direct traversal axioms: [Classical.choice,
+ propext,
+ Quot.sound]; Lean axiom collector: [propext, Classical.choice, Quot.sound]
+Unavailable theorem bodies: 0
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Monsky.Assembly.h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Monsky.Assembly.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_317288.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
