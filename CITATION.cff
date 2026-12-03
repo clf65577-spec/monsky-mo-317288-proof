@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this proof or verification package, please cite this repository and the original MathOverflow problem."
+title: "Monsky MO 317288: Lean proof and verification package"
+type: software
+authors:
+  - name: "clf65577-spec"
+    website: "https://github.com/clf65577-spec"
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/clf65577-spec/monsky-mo-317288-proof"
+keywords:
+  - Lean 4
+  - formal proof
+  - modular forms
+  - characteristic 3
+  - MathOverflow
+references:
+  - type: generic
+    title: "A conjectural formula for the minimal degree function attached to recursion in characteristic 3"
+    authors:
+      - family-names: "Monsky"
+        given-names: "Paul"
+    url: "https://mathoverflow.net/questions/317288"
