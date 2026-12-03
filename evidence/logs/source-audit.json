@@ -1,0 +1,114 @@
+{
+  "sha256": "44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9",
+  "bytes": 220560,
+  "imports": [
+    "OMAStatements.S_mo_317288"
+  ],
+  "forbidden_hits": [],
+  "namespace_declarations": [
+    "Monsky.Assembly",
+    "Monsky.Bridge",
+    "Monsky.DigitOrder",
+    "Monsky.Schur",
+    "Monsky.Ternary",
+    "MonskyCloseSeeds",
+    "MonskyDomain",
+    "MonskyDual",
+    "MonskyOrdinary",
+    "MonskyPeriod",
+    "MonskySchur",
+    "MonskySplit",
+    "MonskyTranslationTel",
+    "MonskyUnique",
+    "OMA.R_mo_317288_R1"
+  ],
+  "instance_declarations": [],
+  "target_occurrences": [
+    [
+      867,
+      "type_of% @OMA.S_mo_317288.main := by"
+    ],
+    [
+      892,
+      "theorem main : H1 → H2 → type_of% @OMA.S_mo_317288.main := by"
+    ],
+    [
+      2479,
+      "theorem close (h : AllSharp coeff) : type_of% @OMA.S_mo_317288.main :="
+    ],
+    [
+      5131,
+      "theorem OMA.solution : type_of% @OMA.S_mo_317288.main := by"
+    ]
+  ],
+  "simp_rules": [
+    [
+      1624,
+      "reversePairing_apply"
+    ],
+    [
+      2076,
+      "low_append"
+    ],
+    [
+      2082,
+      "top_append"
+    ],
+    [
+      2088,
+      "append_top_low"
+    ],
+    [
+      2106,
+      "degree_append"
+    ],
+    [
+      2165,
+      "top_rev"
+    ],
+    [
+      2170,
+      "low_rev"
+    ],
+    [
+      2491,
+      "pack0"
+    ],
+    [
+      2493,
+      "pack1"
+    ],
+    [
+      2495,
+      "pack2"
+    ],
+    [
+      2502,
+      "vb_zero"
+    ],
+    [
+      2503,
+      "vb_add"
+    ],
+    [
+      2505,
+      "vb_sub"
+    ],
+    [
+      2507,
+      "vb_neg"
+    ],
+    [
+      2732,
+      "old_zero"
+    ],
+    [
+      2733,
+      "lift_zero"
+    ],
+    [
+      2970,
+      "reversalPair_single"
+    ]
+  ]
+}

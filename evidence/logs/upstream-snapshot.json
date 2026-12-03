@@ -1,0 +1,180 @@
+{
+  "branch_snapshot": {
+    "ref": "main",
+    "sha": "430e492d1fe388c2d9d4b291786bfd428e786a35",
+    "git_tree": "3366abf26a64008e119467552a118903e406c639",
+    "commit_date": "2026-12-02T10:24:28Z",
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/branches/main"
+  },
+  "verified_subtrees": {
+    "tools": {
+      "sha": "2daf2b5f3b6f1cd923e117bac4475e6de6edf2ee",
+      "truncated": false,
+      "count": 75,
+      "matches": [
+        {
+          "path": "check.sh",
+          "mode": "100755",
+          "type": "blob",
+          "sha": "9388ae4d306e65d3bd48e89a6a1e17bc8a8da916",
+          "size": 11481,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/9388ae4d306e65d3bd48e89a6a1e17bc8a8da916"
+        },
+        {
+          "path": "lint.py",
+          "mode": "100755",
+          "type": "blob",
+          "sha": "e4c9765c06bf5de2caecb236364bc6a171671348",
+          "size": 35906,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/e4c9765c06bf5de2caecb236364bc6a171671348"
+        },
+        {
+          "path": "oma.sh",
+          "mode": "100755",
+          "type": "blob",
+          "sha": "19b9ccd4e3c89daf2129ce91b17b1872541e18a5",
+          "size": 77137,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/19b9ccd4e3c89daf2129ce91b17b1872541e18a5"
+        },
+        {
+          "path": "oma_audit.lean",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "88d66374165cc645261df6e5549d4f2570cbef80",
+          "size": 1908,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/88d66374165cc645261df6e5549d4f2570cbef80"
+        },
+        {
+          "path": "oma_stage.lean",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e0e6064c6c70e6e184a9186571a4a4131bfc128b",
+          "size": 3990,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/e0e6064c6c70e6e184a9186571a4a4131bfc128b"
+        }
+      ]
+    },
+    "data": {
+      "sha": "aec07a153dc3cad64bddac60b64af57a3fb79aff",
+      "truncated": false,
+      "count": 13,
+      "matches": [
+        {
+          "path": "catalog.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a9ce8999fa8f93813d0477e74a15f82f63133996",
+          "size": 3585709,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/a9ce8999fa8f93813d0477e74a15f82f63133996"
+        },
+        {
+          "path": "extra.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "59b2553869490d189666e27e2829ef474745ade8",
+          "size": 444626,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/59b2553869490d189666e27e2829ef474745ade8"
+        },
+        {
+          "path": "extra2.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f1023327246b38c6ee483d1b18d4270071dc0b2d",
+          "size": 12262324,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/f1023327246b38c6ee483d1b18d4270071dc0b2d"
+        },
+        {
+          "path": "extra3.json.gz",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7668ef6da2e272c866a4a99fba4a81da7de9c635",
+          "size": 14029524,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/7668ef6da2e272c866a4a99fba4a81da7de9c635"
+        },
+        {
+          "path": "placeholders.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c7e3a90b0b2fa2534c58799709dbd2416c98ab3a",
+          "size": 16891,
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/c7e3a90b0b2fa2534c58799709dbd2416c98ab3a"
+        }
+      ]
+    }
+  },
+  "statement_blob": {
+    "sha": "d0252323ece6eb775237a02e58fa1891bbb84574",
+    "sha256": "958ac73b36ef0548901036f65eb8abbed52f27c5ea712fadd7030d9a7167d052",
+    "bytes": 3745,
+    "source": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/blobs/d0252323ece6eb775237a02e58fa1891bbb84574"
+  },
+  "default_branch_code_search": {
+    "statement_total": 1,
+    "statement_incomplete": false,
+    "statement_hits": [
+      {
+        "path": "statements/mo-317288.lean",
+        "sha": "d0252323ece6eb775237a02e58fa1891bbb84574",
+        "html_url": "https://github.com/lefttosolve2/open-math-agents/blob/bb69dbd0a893b3768c6ae6853eed2dfdf7d0c224/statements/mo-317288.lean"
+      }
+    ],
+    "proof_total": 0,
+    "proof_incomplete": false,
+    "proof_query": "https://api.github.com/search/code?q=OMA.solution%20filename%3Amo-317288.lean%20repo%3Alefttosolve2%2Fopen-math-agents"
+  },
+  "pr120506": {
+    "number": 120506,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/120506",
+    "base": "main",
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "173e293ecbd669107efcde17b07efb3b285dd191",
+    "created_at": "2026-11-29T21:24:42Z",
+    "merged_at": "2026-12-01T21:45:45Z",
+    "changed_files": 1
+  },
+  "pr181220": {
+    "number": 181220,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/181220",
+    "title": "[batch] mo-317288.R1: reduce Monsky to sparse upper and lower pivot bounds",
+    "base": "main",
+    "base_sha": "71350da697e53e6be214e731c98ae914cfcaf05f",
+    "state": "open",
+    "merged": false,
+    "head_sha": "9ff46278c410042d5298be6193fa1936ad279634",
+    "created_at": "2026-12-02T06:51:26Z",
+    "updated_at": "2026-12-02T06:51:26Z",
+    "changed_files": 1
+  },
+  "pr_exact_id_results": [
+    {
+      "issue_number": 181220,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/181220",
+      "title": "[batch] mo-317288.R1: reduce Monsky to sparse upper and lower pivot bounds"
+    },
+    {
+      "issue_number": 120506,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/120506",
+      "title": "mo-317288: statement"
+    }
+  ],
+  "competing_pr_results": [
+    {
+      "issue_number": 181220,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/181220",
+      "title": "[batch] mo-317288.R1: reduce Monsky to sparse upper and lower pivot bounds"
+    }
+  ],
+  "left_to_solve": {
+    "page": "https://lefttosolve.com/p/mo-317288",
+    "page_display": "Open problem: find a proof",
+    "official_target": "OMA.S_mo_317288.main",
+    "brief_generated_at": "2026-12-02T10:07:00Z",
+    "exact_path_queue": {
+      "asOf": "2026-12-02T10:16:31.163Z",
+      "earliest": {},
+      "method": "view=earliest with original author excluded"
+    }
+  },
+  "direct_contents_limit": "Exact candidate paths on newer main tree returned rate-limit or unavailable responses. Statement blob bytes, default-branch code index, live problem status and exact-path queue were checked separately."
+}

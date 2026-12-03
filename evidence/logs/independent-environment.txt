@@ -1,0 +1,23 @@
+2026-12-02T18:10:17+08:00
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+94365aad311f4ac9b7b98be39583c327b884cae2 Include the stock catalogue long-tail inputs
+## review/monsky-mo-317288
+?? .oma/
+?? proofs/
+03997bded097075142ab95571f088482a7136b2c1c642ec0d03b4ca8f43b2018  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/tools/check.sh
+5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/tools/lint.py
+5fa58ef50a3dc406a05c0f34fa487c1606e4958d50009475417a3cbae2e5bd33  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/tools/oma.sh
+a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/tools/oma_audit.lean
+ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/tools/oma_stage.lean
+3aca811ce338ddba582cd46aef321c3e9fe165220c77207201d3c25a21e9970e  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/data/catalog.json
+e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/data/extra.json
+3cc27dfb3b289d7e5c9134dc07587d192578e73e7d4818effad85d75d97a1923  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/data/extra2.json
+4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/data/extra3.json.gz
+98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/data/placeholders.json
+958ac73b36ef0548901036f65eb8abbed52f27c5ea712fadd7030d9a7167d052  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/statements/mo-317288.lean
+44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9  /workspace/scratch/c3372bf974ba/monsky-review/work/oma/proofs/mo-317288.lean
+3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71  /workspace/scratch/c3372bf974ba/monsky-review/work/formal-conjectures/lean-toolchain
+c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9  /workspace/scratch/c3372bf974ba/monsky-review/work/formal-conjectures/lake-manifest.json

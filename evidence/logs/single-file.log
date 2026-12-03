@@ -1,0 +1,33 @@
+ReviewProof.lean:1302:56: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReviewProof.lean:2607:44: warning: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReviewProof.lean:2611:53: warning: This simp argument is unused:
+  LinearMap.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, pack0, pack1, pack2, kb hx.1, map_zero, add_zero, zero_add, map_neg, LinearMap.neg_apply,
+    map_add, LinearMap.add_apply, adjD C, adjU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ReviewProof.lean:2662:6: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReviewProof.lean:5126:47: warning: This simp argument is unused:
+  Polynomial.coeff_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ternary.coeff, OMA.S_mo_317288.Abasis]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

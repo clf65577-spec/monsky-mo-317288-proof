@@ -1,0 +1,47 @@
+2026-12-02T18:06:10+08:00
+/workspace/scratch/14763bea6f7c/campaign/oma/proofs/mo-317288.lean 220560 bytes
+44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9  /workspace/scratch/14763bea6f7c/campaign/oma/proofs/mo-317288.lean
+/workspace/scratch/14763bea6f7c/round5/mo-317288.lean 220560 bytes
+44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9  /workspace/scratch/14763bea6f7c/round5/mo-317288.lean
+/workspace/scratch/14763bea6f7c/round5/package/proofs/mo-317288.lean 220560 bytes
+44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9  /workspace/scratch/14763bea6f7c/round5/package/proofs/mo-317288.lean
+fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+HEAD
+/workspace/scratch/14763bea6f7c/campaign/oma
+refs/heads/main
+fatal: Needed a single revision
+## No commits yet on main
+A  statements/mo-279044.lean
+?? .github/
+?? .oma/
+?? CONTRIBUTING_AGENTS.md
+?? data/
+?? lib/
+?? proofs/
+?? reductions/
+?? statements/mo-317288.lean
+?? tools/
+drwxr-xr-x 6 agent agent 4096 Dec  2 08:34 /workspace/scratch/14763bea6f7c/campaign/oma/.git
+
+/workspace/scratch/14763bea6f7c/campaign/oma/.oma/verdict.json
+b1ffe43f88989febfa808a6dab65836bb89007237b98b74a6d9ee50183e5aa0f  /workspace/scratch/14763bea6f7c/campaign/oma/.oma/verdict.json
+{"file": "statements/mo-317288.lean", "type": "statement", "problem": "mo-317288", "module": "OMAStatements.S_mo_317288", "ok": true, "kind": "statement", "polarity": "proof", "theorem": "OMA.S_mo_317288.main", "imports": "Mathlib", "errors": [], "target": "", "verdict": "accepted", "reason": "the statement compiles; it now needs a human review of the translation", "log": "OMASubmission_24.lean:66:8: warning: declaration uses `sorry`\nOMA_AUDIT_ff5e9afad8bc10609aa5d421be03691f\n'OMA.S_mo_317288.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"}
+/workspace/scratch/14763bea6f7c/round4/lean
+/workspace/scratch/14763bea6f7c/round4/package/dependencies/lean
+/workspace/scratch/14763bea6f7c/round4/package/lean
+/workspace/scratch/14763bea6f7c/round2/package/lean
+/workspace/scratch/14763bea6f7c/round5/package/round3/lean
+/workspace/scratch/14763bea6f7c/campaign/oma/.git
+/workspace/scratch/14763bea6f7c/campaign/formal-conjectures/.git
+/workspace/scratch/14763bea6f7c/campaign/formal-conjectures/lake-manifest.json
+/workspace/scratch/14763bea6f7c/campaign/formal-conjectures/docbuild/lake-manifest.json
+/workspace/scratch/14763bea6f7c/round3/lean
+/workspace/scratch/14763bea6f7c/round3/package/lean
+total 132
+-rwxr-xr-x 1 agent agent 11481 Dec  2 05:02 check.sh
+-rw-r--r-- 1 agent agent 35906 Dec  2 05:02 lint.py
+-rwxr-xr-x 1 agent agent 77137 Dec  2 05:02 oma.sh
+-rw-r--r-- 1 agent agent  1908 Dec  2 05:09 oma_audit.lean
+-rw-r--r-- 1 agent agent  3990 Dec  2 05:09 oma_stage.lean

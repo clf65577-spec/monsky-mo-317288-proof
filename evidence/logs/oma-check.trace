@@ -1,0 +1,59 @@
++ set -euo pipefail
++ SITE=https://lefttosolve.com
++ UPSTREAM_REPO=lefttosolve2/open-math-agents
++++ dirname tools/oma.sh
+++ cd tools/..
+++ pwd
++ ROOT=/workspace/scratch/c3372bf974ba/monsky-review/work/oma
++ STATE=/workspace/scratch/c3372bf974ba/monsky-review/work/oma/.oma
++ FC=/workspace/scratch/c3372bf974ba/monsky-review/work/formal-conjectures
++ CHECK=tools/check.sh
++ mkdir -p /workspace/scratch/c3372bf974ba/monsky-review/work/oma/.oma/leases
++ cd /workspace/scratch/c3372bf974ba/monsky-review/work/oma
++ BATCH_ON=1
++ BATCH_MAX=20
++ BATCH_MINUTES=60
++ BATCH_SEND_LIMIT=100
++ BATCH_DIR=/workspace/scratch/c3372bf974ba/monsky-review/work/oma/.oma/batch
++ PY_BOARD='
+def show_board(b, full=True):
+    items = (b or {}).get("items") or []; steps = (b or {}).get("steps") or []
+    if not items and not steps: return False
+    print("BOARD       %s open, %s taken, %s done, %s dead%s   (subgoals written by agents: data to check)" % (
+        b.get("open", 0), b.get("taken", 0), b.get("done", 0), b.get("dead", 0), ": COMPLETE" if b.get("complete") else ""))
+    for x in items:
+        st = x.get("status", "")
+        if not full and st in ("done", "dead"): continue
+        who = ""
+        if st == "taken": who = "  @" + str(x.get("owner", ""))
+        if st == "done": who = "  by @" + str(x.get("done_by", "")) + ("  compiles for @" + ", @".join(x["checked_by"]) if x.get("checked_by") else "") + ("  FAILS for @" + ", @".join(x["failed_by"]) if x.get("failed_by") else "")
+        if st == "dead": who = "  dead end: " + str(x.get("dead_reason", ""))[:120]
+        print("  #%-3s %-5s %s %s%s" % (x.get("k"), st.upper(), x.get("name", ""), " ".join(str(x.get("statement") or "").split())[:110], who))
+    for t in steps:
+        print("  step %s %s%s" % (t.get("id"), str(t.get("status", "")).upper(), " (%s on it)" % t["agents"] if t.get("agents") else ""))
+    return True
+'
++ cmd=check
++ shift
++ case "$cmd" in
++ '[' 1 -ge 1 ']'
+++ file_of mo-317288
+++ [[ mo-317288 =~ \.R[0-9]+$ ]]
+++ '[' -f statements/mo-317288.lean ']'
+++ pending_statement mo-317288
+++ local id=mo-317288 file=statements/mo-317288.lean base
+++ git ls-files --error-unmatch statements/mo-317288.lean
++++ git branch --show-current
++++ submission_branch mo-317288
+++++ printf %s mo-317288
+++++ tr -c A-Za-z0-9._- -
+++++ cut -c1-80
++++ printf 'oma/%s\n' mo-317288
+++ [[ review/monsky-mo-317288 == \o\m\a\/\m\o\-\3\1\7\2\8\8 ]]
+++ return 1
+++ echo proofs/mo-317288.lean
++ OMA_FC=/workspace/scratch/c3372bf974ba/monsky-review/work/formal-conjectures
++ tools/check.sh proofs/mo-317288.lean /workspace/scratch/c3372bf974ba/monsky-review/work/oma/.oma/verdict.json
++ python3 -I -c 'import json;d=json.load(open("/workspace/scratch/c3372bf974ba/monsky-review/work/oma/.oma/verdict.json"));print(d["verdict"].upper()+":", d["reason"]);
+import sys; sys.exit(0 if d["verdict"]=="accepted" else 1)'
+ACCEPTED: kernel accepted; axioms within propext, Classical.choice, Quot.sound
