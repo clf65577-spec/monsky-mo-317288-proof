@@ -58,7 +58,7 @@ Pinned environment:
 | Left to Solve checker snapshot used in the independent review | `430e492d1fe388c2d9d4b291786bfd428e786a35` |
 | Proof SHA-256 | `44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9` |
 
-See [`reproduction/ENVIRONMENT.md`](reproduction/ENVIRONMENT.md) and [`reproduction/CHECKER.md`](reproduction/CHECKER.md). The original replay script is preserved as [`reproduction/replay-checks.sh`](reproduction/replay-checks.sh).
+See [`reproduction/ENVIRONMENT.md`](reproduction/ENVIRONMENT.md) and [`reproduction/CHECKER.md`](reproduction/CHECKER.md). A corrected repository-relative replay script is provided as [`reproduction/replay-checks.sh`](reproduction/replay-checks.sh); it uses the minimal pinned checker fixture under `reproduction/checker-fixture/`.
 
 ## Verification layers
 
@@ -77,16 +77,20 @@ This repository deliberately separates several claims:
 proofs/                 golden standalone Lean proof
 statements/             pinned official statement
 analytic/               eight-page mathematical proof (MD + PDF)
-reproduction/           pinned environment and replay instructions
+reproduction/           pinned environment, minimal checker fixture, replay instructions
 audit/                  reading map, statement/prior-art review, adversarial audit
 evidence/logs/          checker receipts and build/audit logs
 evidence/finite-checks/ independent exact finite computation
 evidence/certificates/  dependency graph, modular Lean sources, audit scripts
-evidence/checker-snapshot/ pinned checker/data snapshot used for review
+evidence/checker-snapshot/ selected pinned checker inputs preserved from review
 evidence/human-review/  preserved human-review packet files
 research/               campaign report and research ledger
 reductions/              earlier R1 reduction, kept for provenance
 ```
+
+## Preserved source packages
+
+The Git repository includes the compact `monsky-round5.zip` and `monsky-human-review.zip` source packages. The larger 18.4 MB aggregate review bundle is intentionally not duplicated in Git because its substantive contents are unpacked into `audit/`, `evidence/`, `proofs/`, `statements/`, and `reproduction/`. Its archival SHA-256 is recorded in the local full-package distribution.
 
 ## Upstream history
 
