@@ -1,0 +1,91 @@
+{
+  "n_range_inclusive": [
+    0,
+    728
+  ],
+  "original_formula_equalities": 2187,
+  "literal_original_columns_cross_checked": 121,
+  "largest_basis_column_J": 19682,
+  "zero_dmin": {
+    "1": null,
+    "10": null,
+    "28": null
+  },
+  "seed_H1_and_H2_instances": 160,
+  "paired_cutoffs_and_outer_corrections": [
+    {
+      "length": 0,
+      "odd_p": 3,
+      "even_p": 9,
+      "m": 1,
+      "strict_before": 0,
+      "boundary": 1
+    },
+    {
+      "length": 1,
+      "odd_p": 27,
+      "even_p": 81,
+      "m": 3,
+      "strict_before": 3,
+      "boundary": 3
+    },
+    {
+      "length": 2,
+      "odd_p": 243,
+      "even_p": 729,
+      "m": 9,
+      "strict_before": 36,
+      "boundary": 9
+    },
+    {
+      "length": 3,
+      "odd_p": 2187,
+      "even_p": 6561,
+      "m": 27,
+      "strict_before": 351,
+      "boundary": 27
+    }
+  ],
+  "regular_only_residuals_at_21_36": {
+    "21": [
+      [
+        5,
+        2
+      ],
+      [
+        14,
+        1
+      ]
+    ],
+    "36": [
+      [
+        8,
+        1
+      ],
+      [
+        14,
+        2
+      ]
+    ]
+  },
+  "cancellation_windows_J": {
+    "17": 16,
+    "18": 8,
+    "19": 18,
+    "20": 19,
+    "21": 14,
+    "22": 21,
+    "23": 22,
+    "24": 20,
+    "25": 24,
+    "32": 31,
+    "33": 29,
+    "34": 33,
+    "35": 34,
+    "36": -1,
+    "37": 36,
+    "38": 37,
+    "39": 32,
+    "40": 39
+  }
+}
