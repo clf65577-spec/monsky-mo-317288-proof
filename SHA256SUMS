@@ -45,10 +45,6 @@ fec5596c5c7431bc097dd2fc7ba39a93b1410c4ab6fdf49ededadbb872bec726  ./evidence/cer
 c76563ebad6b91aaec64e1194e26a897eb7b427255a8eea46ae170f6a3b57d36  ./evidence/certificates/round5-src/State.lean
 266e5f5cf96f220876779bc8a09507323151684eec96cd76df38d5672c8fa9d1  ./evidence/certificates/round5-src/Targets.lean
 f8c480c1f87992f83b35009c3e92dd452c9703032918dfa4726e3e66076a2289  ./evidence/certificates/verify_f3.py
-3aca811ce338ddba582cd46aef321c3e9fe165220c77207201d3c25a21e9970e  ./evidence/checker-snapshot/data/catalog.json
-e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a  ./evidence/checker-snapshot/data/extra.json
-3cc27dfb3b289d7e5c9134dc07587d192578e73e7d4818effad85d75d97a1923  ./evidence/checker-snapshot/data/extra2.json
-4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84  ./evidence/checker-snapshot/data/extra3.json.gz
 98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50  ./evidence/checker-snapshot/data/placeholders.json
 958ac73b36ef0548901036f65eb8abbed52f27c5ea712fadd7030d9a7167d052  ./evidence/checker-snapshot/statements/mo-317288.lean
 03997bded097075142ab95571f088482a7136b2c1c642ec0d03b4ca8f43b2018  ./evidence/checker-snapshot/tools/check.sh
