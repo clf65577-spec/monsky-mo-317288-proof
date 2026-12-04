@@ -12,7 +12,7 @@ This repository packages a standalone Lean proof of Paul Monsky's MathOverflow p
 - **Golden proof SHA-256:** `44b6c726a6ab5a1d1941e18648b7302dc78d603af43e9b912b157db23ed2ced9`
 - **Independent AI-assisted adversarial review:** internal status `L5 confirmed + L6-ready`
 - **Independent human / project confirmation:** pending
-- **Upstream whole-proof PR:** not yet opened as of 2026-12-03; an earlier reduction PR remains open
+- **Upstream whole-proof PR:** [lefttosolve2/open-math-agents#188898](https://github.com/lefttosolve2/open-math-agents/pull/188898) — open, non-draft, awaiting upstream CI / project review; the earlier reduction PR remains open separately
 
 The phrase **L5 confirmed + L6-ready** is the project's internal review label. It does **not** mean that MathOverflow, Left to Solve, Paul Monsky, or an independent human mathematician has endorsed the proof.
 
@@ -96,6 +96,7 @@ The Git repository includes the compact `monsky-round5.zip` and `monsky-human-re
 
 - MathOverflow problem: <https://mathoverflow.net/questions/317288>
 - Left to Solve problem: <https://lefttosolve.com/p/mo-317288>
+- Whole-proof PR: <https://github.com/lefttosolve2/open-math-agents/pull/188898>
 - Earlier reduction PR: <https://github.com/lefttosolve2/open-math-agents/pull/181220>
 - Frozen fork commit containing only the whole proof: <https://github.com/clf65577-spec/open-math-agents/commit/4a247832b9c5c1381c9ed831377a965f261333d0>
 
